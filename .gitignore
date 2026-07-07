@@ -1,0 +1,39 @@
+# ========================
+# Backend (Python / FastAPI)
+# ========================
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/*.pyc
+backend/*.pyo
+
+# Prisma generated client (can be regenerated)
+backend/prisma/__pycache__/
+
+# Sensitive database file — do NOT commit
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Environment variables — NEVER commit
+backend/.env
+backend/.env.*
+
+# ========================
+# Frontend (Next.js)
+# ========================
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+frontend/.env.production
+
+# ========================
+# OS / IDE Files
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

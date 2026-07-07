@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+beautifulsoup4
+playwright
+httpx
+google-genai
+prisma
+python-jose[cryptography]
+openpyxl
+python-docx
+fpdf2
+pytest
+python-multipart
